@@ -10,11 +10,12 @@
 - **How to reach me akhilkamale@gmail.com**
 
 
-<p >
-  <img src="https://img.shields.io/badge/From-Tiurpati_-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/College-Sri Venkateswara College of Engineering-purple?style=flat-square" />
-  <img src="https://komarev.com/ghpvc/?username=Akhileswar6&label=Profile+Views&color=0e75b6&style=flat" alt="views" />
-</p>
+[![Location](https://img.shields.io/badge/Bengaluru%2C%20India-1E293B?style=flat-square&logo=googlemaps&logoColor=white)](https://www.linkedin.com/in/akhileswar-kamale/)
+[![Email](https://img.shields.io/badge/Email-akhilkamale%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:akhilkamale@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akhileswar-kamale/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-akhileswar--orcin.vercel.app-4C1D95?style=flat-square&logo=vercel&logoColor=white)](https://akhileswar-orcin.vercel.app/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40linesbyakhileswar-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/linesbyakhileswar)
+![Profile Views](https://komarev.com/ghpvc/?username=Akhileswar6&label=Profile+Views&color=4C1D95&style=flat-square)
 
 </div>
 
@@ -23,25 +24,7 @@
 
 
 
-<h3 align="left">Connect with me</h3>
 
-<p align="left">
-<a href="https://www.linkedin.com/in/akhileswar-kamale/">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30"/>
-</a>
-<a href="https://leetcode.com/u/Akhileswar6/">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30"/>
-</a>
-<a href="https://auth.geeksforgeeks.org/user/akhil">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" height="30"/>
-</a>
-<a href="https://www.hackerrank.com/profile/akhilkamale">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" height="30"/>
-</a>
-<a href="https://instagram.com/linesbyakhileswar">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30"/>
-</a>
-</p>
 
 <h3 align="left">Languages and Tools:</h3>
 
